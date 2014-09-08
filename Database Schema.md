@@ -12,7 +12,7 @@
         troopnum INT NOT NULL,
         election_date DATETIME,
         meeting_location TEXT,
-	reg_active INT,
+        reg_active INT,
         youth_present INT,
         num_eligible INT,
         ballots_returned INT,
@@ -36,12 +36,12 @@
         lastname TEXT NOT NULL,
         bsa_member_id BIGINT NOT NULL,
         scout_email TEXT,
-	parent_email TEXT,
+        parent_email TEXT,
         mailing_address1 TEXT,
         mailing_address2 TEXT,
         city TEXT,
         state TEXT,
         zip TEXT,
-	birthdate DATETIME,
-	phone TEXT
+        birthdate DATETIME,
+        phone TEXT
     );
