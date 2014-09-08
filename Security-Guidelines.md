@@ -4,4 +4,4 @@ The primary concern is that any access to the pages involving this data must be 
 
 As this system is designed to use Wordpress as the platform, it is essential that you keep up-to-date on Wordpress security updates and updates to any of the plugins you are using on your site.
 
-Remember that any software you run on the server could be used as an attack vector to access your database, so maintaining security updates for anything else you have on your site is also essential.  A lot of shared hosting providers will take care of a lot of this for you, but as the person deploying the 
+Remember that any software you run on the server could be used as an attack vector to access your database, so maintaining security updates for anything else you have on your site is also essential.  A lot of shared hosting providers will take care of a lot of this for you, but as the person deploying the site you need to make sure that either they are or you are.
