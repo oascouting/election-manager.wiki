@@ -1,3 +1,9 @@
+This is intended to be a wordpress plugin specifically designed to collect election results from a BSA Order of the Arrow election
+
+This plugin is still in the planning stages and no code exists yet.
+
+Nataepu Shohpe Lodge's existing election results entry system utilizes a Google Docs Spreadsheet Form. We've run into some inconveniences using it which prompted investigating writing this plugin. Some of the initial planning is in the issue tracker at https://github.com/oa-bsa/election-manager/issues . Current "bugs" are problems with the existing system that we hope to rectify by writing this. Enhancements are additional things that would be nice to do.
+
 # Phase 1
 Implement a clone of the existing system, but with the bugs enumerated in the tracker fixed.  This is the minimum required to have a usable system for the 2014-2015 election season.  If we manage to implement anything from Phase 2 it'll be a bonus.
 
