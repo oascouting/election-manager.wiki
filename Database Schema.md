@@ -14,7 +14,7 @@
         leader_phone VARCHAR(20),
         leader_email VARCHAR(250),
         meeting_location TEXT,
-        UNIQUE(chapter,troopnum)
+        UNIQUE(chapter_id,troopnum)
     )
 
     CREATE TABLE ${dbprefix}election (
@@ -50,5 +50,6 @@
         state CHAR(2) NOT NULL,
         zip VARCHAR(10),
         birthdate DATE,
-        phone VARCHAR(20)
+        phone VARCHAR(20),
+        UNIQUE(election_id,bsa_member_id)
     );
