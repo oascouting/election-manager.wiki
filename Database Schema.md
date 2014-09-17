@@ -1,47 +1,54 @@
 # Draft Database Schema
 
-    CREATE TABLE {prefix}district (
+    CREATE TABLE ${dbprefix}chapter (
         id INT PRIMARY KEY AUTOINCREMENT,
         unitid INT NOT NULL,
         name TINYTEXT NOT NULL DEFAULT ""
     )
 
-    CREATE TABLE {prefix}election (
+    CREATE TABLE ${dbprefix}troop (
         id INT PRIMARY KEY AUTOINCREMENT,
-        district INT NOT NULL FOREIGN KEY {prefix}district(id),
+        chapter_id INT NOT NULL FOREIGN KEY ${dbprefix}chapter(id),
         troopnum INT NOT NULL,
-        election_date DATETIME,
+        leader_name VARCHAR(120),
+        leader_phone VARCHAR(20),
+        leader_email VARCHAR(250),
         meeting_location TEXT,
+        UNIQUE(chapter,troopnum)
+    )
+
+    CREATE TABLE ${dbprefix}election (
+        id INT PRIMARY KEY AUTOINCREMENT,
+        troop_id INT NOT NULL FOREIGN KEY ${dbprefix}troop(id),
+        election_date DATE,
+        submission_source CHAR(2) NOT NULL DEFAULT "UE", /* or SM */
         reg_active INT,
         youth_present INT,
         num_eligible INT,
         ballots_returned INT,
         ballots_required INT,
         num_elected INT,
-        leader_name TEXT,
-        leader_phone TEXT,
-        leader_email TEXT,
         additional_info TEXT,
-        submitter_name TEXT,
-        submitter_email TEXT,
-        submitter_phone TEXT,
-        UNIQUE(district,troop)
+        submitter_name VARCHAR(120),
+        submitter_email VARCHAR(250),
+        submitter_phone VARCHAR(20),
+        UNIQUE(troop_id,submission_source)
     );
 
-    CREATE TABLE {prefix}electedscout (
+    CREATE TABLE ${dbprefix}electedscout (
         id INT PRIMARY KEY AUTOINCREMENT,
-        election_id INT NOT NULL FOREIGN KEY {prefix}election(id),
-        firstname TEXT NOT NULL,
-        middlename TEXT NOT NULL DEFAULT "",
-        lastname TEXT NOT NULL,
+        election_id INT NOT NULL FOREIGN KEY ${dbprefix}election(id),
+        firstname VARCHAR(120) NOT NULL,
+        middlename VARCHAR(120) NOT NULL DEFAULT "",
+        lastname VARCHAR(120) NOT NULL,
         bsa_member_id BIGINT NOT NULL,
-        scout_email TEXT,
-        parent_email TEXT,
-        mailing_address1 TEXT,
-        mailing_address2 TEXT,
-        city TEXT,
-        state TEXT,
-        zip TEXT,
-        birthdate DATETIME,
-        phone TEXT
+        scout_email VARCHAR(250),
+        parent_email VARCHAR(250),
+        mailing_address1 VARCHAR(120),
+        mailing_address2 VARCHAR(120),
+        city VARCHAR(60) NOT NULL,
+        state CHAR(2) NOT NULL,
+        zip VARCHAR(10),
+        birthdate DATE,
+        phone VARCHAR(20)
     );
