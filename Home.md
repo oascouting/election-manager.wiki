@@ -5,7 +5,7 @@ This plugin is still in development, and it not yet usable. If you know PHP and 
 Nataepu Shohpe Lodge's existing election results entry system utilizes a Google Docs Spreadsheet Form. We've run into some inconveniences using it which prompted investigating writing this plugin. Some of the initial planning is in the issue tracker at https://github.com/oa-bsa/election-manager/issues . Current "bugs" are problems with the existing system that we hope to rectify by writing this. Enhancements are additional things that would be nice to do.
 
 # Phase 1
-Implement a clone of the existing system, but with the bugs enumerated in the tracker fixed.  This is the minimum required to have a usable system for the 2014-2015 election season.  If we manage to implement anything from Phase 2 it'll be a bonus.
+Implement a clone of the existing system, but with the bugs enumerated in the tracker fixed.  This is the minimum required to have a usable system for the 2015-2016 election season.  If we manage to implement anything from Phase 2 it'll be a bonus.
 
 1. Basic forms for data submission. Use the same back end for both UE and SM submissions, just set a flag in the data for which one it came from.
 1. No user logins for submission, just blind URLs like existing system (login required to view submissions)
