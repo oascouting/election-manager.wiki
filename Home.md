@@ -6,6 +6,8 @@ Nataepu Shohpe Lodge's existing election results entry system utilizes a Contact
 
 **Status as of June 2016**: election season snuck up on us, and we discovered some new tricks with the CF7 plugin that made it easier to hack new things on top of it instead of writing self-contained code.  Phase 1's objectives were reached for our purposes by adding some MySQL Views to CF7's data storage and a few new tables to copy data into as it was managed, and a small mini-plugin that implemented a few pages for managing the data in a more-compatible way than CF7 does.  A couple election date tracking features (see Phase 3) were also obtained by a combination of CF7 forms and the SimpleCalendar plugin sitting on top of a Google Calendar.  We'd still like to make it self-contained, as the base setup within CF7 itself and SimpleCalendar is not exactly straightforward so we'd rather not have them as dependencies.  Not to mention it was written in a hurry and really feels like a hack.  I hope to have the code we did write posted here somewhere shortly.
 
+**Status as of May 2018**: The CF7 based system has continued to evolve - the code for that is at https://github.com/justdave/nslodge-wp-customizations
+
 # Phase 1
 Implement a clone of the existing system, but with the bugs enumerated in the tracker fixed.  This is the minimum required to have a usable system for the 2015-2016 election season.  If we manage to implement anything from Phase 2 it'll be a bonus.
 
